@@ -58,11 +58,11 @@ Settings › Options.
 ### Publishing a release (maintainer)
 
 ```bash
-./release.sh 1.4 notes.md
+./release.sh <version> notes.md     # e.g. ./release.sh 1.3.4 notes.md
 ```
 
-Sets the version, builds, zips and signs the archive, commits, tags `v1.4`, pushes and creates the
-GitHub release with `Albumine-1.4.zip` and `Albumine-1.4.zip.sig`. The signing key lives in the
+Sets the version, builds, zips and signs the archive, commits, tags `v<version>`, pushes and creates the
+GitHub release with `Albumine-<version>.zip` and `Albumine-<version>.zip.sig`. The signing key lives in the
 login Keychain ("Albumine update signing key", see `Resources/update-key.swift`); **back it up** —
 without it, installed copies cannot be updated automatically anymore.
 
